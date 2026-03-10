@@ -1,0 +1,57 @@
+<div [ngStyle]="{'background-color': color}">
+    <p class="text-5xl">Exo 1</p>
+    <p>Ton nom est: {{ name }} et tu as {{ notification }} notifications.</p>
+
+    <p class="text-5xl">Exo 2</p>
+    <img [src]="image" [alt]="username">
+    <input [value]="username">
+
+    <p class="text-5xl">Exo 3</p>
+    <button class="text-2xl bg-green-500 text-white p-2 rounded" (click)="Incremental()">+ 1</button>
+    <p>Count: {{ count }}</p>
+
+    <p class="text-5xl">Exo 4</p>
+    <p [ngClass]="{ 'vert': isGreen, 'rouge': !isGreen }">
+      Ce texte change de couleur oui oui
+    </p>
+
+    <button (click)="toggleColor()">
+      Basculer la couleur
+    </button>
+
+    <p class="text-5xl">Exo 5</p>
+    <p [ngStyle]="{'font-size.px': size}">
+      Ce texte est à {{ size }} pixels
+    </p>
+
+    <button (click)="AddPixel()">
+      Augmenter la taille
+    </button>
+
+    <p class="text-5xl">Exo 6</p>
+    <div>
+        <label for="nom">Nom:</label>
+        <input class="bg-emerald-300" id="nom" [(ngModel)]="nom" type="text">
+        <label for="prenom">Prénom:</label>
+        <input class="bg-emerald-300" id="prenom" [(ngModel)]="prenom" type="text">
+        <p>Your nom is: {{ nom }} {{ prenom }}</p>
+    </div>
+
+    <p class="text-5xl">Exo7</p>
+
+    <input type="range" min="10" max="50" [(ngModel)]="fontSize">
+
+    <p>Taille actuelle : {{ fontSize }} px</p>
+
+    <p [ngStyle]="{'font-size.px': fontSize}">
+      MEOW
+    </p>
+
+    <p class="text-5xl">Exo8</p>
+    <input type="color" [(ngModel)]="color">
+
+    <p [ngStyle]="{'background-color': color}">
+      Ce paragraphe change de background
+    </p>
+
+</div>
